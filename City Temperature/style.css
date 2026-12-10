@@ -1,0 +1,41 @@
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.main-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: x-large;
+}
+
+input {
+    width: 58%;
+    font-size: medium;
+}
+
+button {
+    padding: 5px 15px;
+}
+
+.message{
+    margin-top: 20px;
+}
+
+h2 {
+    margin-bottom: 0;
+    margin-top: 10px;
+}
+
+.red {
+    color: rgb(250, 10, 10);
+}
