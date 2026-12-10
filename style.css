@@ -1,0 +1,13 @@
+a {
+    color: black;
+    text-decoration: none;
+}
+
+a:hover {
+    color: red;
+}
+
+li {
+    font-size: 25px;
+    margin-bottom: 5px;
+}
