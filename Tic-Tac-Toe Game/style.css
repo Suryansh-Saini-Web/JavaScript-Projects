@@ -1,0 +1,124 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+h1{
+    font-size: 40px;
+    margin-bottom: 50px;
+}
+
+.game-mode-div {
+    text-align: center;
+}
+
+h2 {
+    color: green;
+}
+
+.game-mode {
+    display: flex;
+    gap: 10px;
+}
+
+.main-div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.game-board{
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(3, 100px);
+}
+
+button {
+    color: black;
+    border: 1px solid black;
+    background-color: rgb(240, 240, 240);
+    font-size: 80px;
+    cursor: pointer;
+}
+
+.winning-line {
+    background-color: red;
+    position: absolute;
+    display: none;
+    border-radius: 5px;
+}
+
+.game-func-btn {
+    padding: 5px 10px;
+    font-size: medium;
+}
+
+.show {
+    display: block;
+}
+
+.hide {
+    display: none;
+}
+
+.row-1 {
+    top: 16.66%;
+    height: 5px;
+    width: 90%;
+    left: 5%;
+}
+
+.row-2 {
+    top: 50%;
+    height: 5px;
+    width: 90%;
+    left: 5%;
+}
+
+.row-3 {
+    top: 83.33%;
+    height: 5px;
+    width: 90%;
+    left: 5%;
+}
+
+.col-1 {
+    height: 90%;
+    width: 5px;
+    top: 5%;
+    left: 16.66%;
+}
+
+.col-2 {
+    height: 90%;
+    width: 5px;
+    top: 5%;
+    left: 50%;
+}
+
+.col-3 {
+    height: 90%;
+    width: 5px;
+    top: 5%;
+    left: 83.33%;
+}
+
+.diag-1{
+    top: 50%;
+    left: -10%;
+    transform: rotate(45deg);
+    height: 5px;
+    width: 120%;
+}
+
+.diag-2{
+    top: 50%;
+    left: -10%;
+    transform: rotate(-45deg);
+    height: 5px;
+    width: 120%;
+}
